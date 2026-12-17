@@ -1,5 +1,7 @@
-streamlit
-pandas
-scikit-learn
-xgboost
-joblib
+# What the deployed Streamlit app needs
+streamlit>=1.40
+pandas>=2.2
+numpy>=1.26
+scikit-learn==1.10.*
+xgboost>=2.1
+joblib>=1.4
