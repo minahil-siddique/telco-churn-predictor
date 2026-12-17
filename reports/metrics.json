@@ -1,0 +1,153 @@
+{
+  "data": {
+    "rows": 7043,
+    "churn_rate": 0.2653698707936959,
+    "churn_rate_by_Contract": {
+      "Month-to-month": 0.4271,
+      "One year": 0.1127,
+      "Two year": 0.0283
+    },
+    "churn_rate_by_InternetService": {
+      "Fiber optic": 0.4189,
+      "DSL": 0.1896,
+      "No": 0.074
+    },
+    "churn_rate_by_PaymentMethod": {
+      "Electronic check": 0.4529,
+      "Mailed check": 0.1911,
+      "Bank transfer (automatic)": 0.1671,
+      "Credit card (automatic)": 0.1524
+    },
+    "churn_rate_first_12_months": 0.47438243366880145,
+    "churn_rate_after_12_months": 0.17129915585752523,
+    "median_monthly_charges": {
+      "No": 64.42500000000001,
+      "Yes": 79.65
+    }
+  },
+  "comparison": [
+    {
+      "model": "Logistic Regression",
+      "cv_roc_auc": 0.8462056078721183,
+      "cv_roc_auc_std": 0.01257181323288683,
+      "cv_f1": 0.5923158544291797,
+      "test_accuracy": 0.8062455642299503,
+      "test_precision": 0.658307210031348,
+      "test_recall": 0.5614973262032086,
+      "test_f1": 0.6060606060606061,
+      "test_roc_auc": 0.8419850680720246
+    },
+    {
+      "model": "K-NN",
+      "cv_roc_auc": 0.8305825182638109,
+      "cv_roc_auc_std": 0.009267596087657122,
+      "cv_f1": 0.5980301763301771,
+      "test_accuracy": 0.7842441447835344,
+      "test_precision": 0.5956284153005464,
+      "test_recall": 0.5828877005347594,
+      "test_f1": 0.5891891891891892,
+      "test_roc_auc": 0.8259978299620243
+    },
+    {
+      "model": "Kernel SVM",
+      "cv_roc_auc": 0.7989489984773229,
+      "cv_roc_auc_std": 0.017272863102052328,
+      "cv_f1": 0.5778186967813963,
+      "test_accuracy": 0.794180269694819,
+      "test_precision": 0.6693548387096774,
+      "test_recall": 0.44385026737967914,
+      "test_f1": 0.5337620578778135,
+      "test_roc_auc": 0.7948539099434241
+    },
+    {
+      "model": "Random Forest",
+      "cv_roc_auc": 0.8443545371658008,
+      "cv_roc_auc_std": 0.008930231870163155,
+      "cv_f1": 0.5767425958164234,
+      "test_accuracy": 0.7977288857345636,
+      "test_precision": 0.6606498194945848,
+      "test_recall": 0.4893048128342246,
+      "test_f1": 0.5622119815668203,
+      "test_roc_auc": 0.8410318013898576
+    },
+    {
+      "model": "XGBoost",
+      "cv_roc_auc": 0.8462143110186006,
+      "cv_roc_auc_std": 0.010799118725245905,
+      "cv_f1": 0.5813991213582054,
+      "test_accuracy": 0.8069552874378992,
+      "test_precision": 0.673469387755102,
+      "test_recall": 0.5294117647058824,
+      "test_f1": 0.592814371257485,
+      "test_roc_auc": 0.8451703738148749
+    },
+    {
+      "model": "ANN (2 hidden layers)",
+      "cv_roc_auc": NaN,
+      "cv_roc_auc_std": NaN,
+      "cv_f1": NaN,
+      "test_accuracy": 0.7977288857345636,
+      "test_precision": 0.6529209621993127,
+      "test_recall": 0.5080213903743316,
+      "test_f1": 0.5714285714285714,
+      "test_roc_auc": 0.8421814048412514
+    }
+  ],
+  "ann": {
+    "epochs": 44,
+    "accuracy": 0.7977288857345636,
+    "precision": 0.6529209621993127,
+    "recall": 0.5080213903743316,
+    "f1": 0.5714285714285714,
+    "roc_auc": 0.8421814048412514
+  },
+  "final": {
+    "model": "XGBoost",
+    "best_params": {
+      "learning_rate": 0.05,
+      "max_depth": 2,
+      "n_estimators": 200,
+      "subsample": 0.8
+    },
+    "cv_roc_auc": 0.8505254392204857,
+    "threshold": 0.35,
+    "test_at_0.5": {
+      "accuracy": 0.808374733853797,
+      "precision": 0.678082191780822,
+      "recall": 0.5294117647058824,
+      "f1": 0.5945945945945946,
+      "roc_auc": 0.8470898240719213
+    },
+    "test_at_threshold": {
+      "accuracy": 0.7835344215755855,
+      "precision": 0.5720250521920668,
+      "recall": 0.732620320855615,
+      "f1": 0.6424384525205158,
+      "roc_auc": 0.8470898240719213
+    },
+    "capture_rates": {
+      "top_10pct": 0.2887700534759358,
+      "top_20pct": 0.5080213903743316,
+      "top_30pct": 0.6737967914438503,
+      "top_40pct": 0.786096256684492
+    },
+    "confusion": {
+      "caught_churners": 274,
+      "missed_churners": 100,
+      "false_alarms": 205,
+      "correct_stays": 830
+    }
+  },
+  "top_drivers": {
+    "tenure": 0.5218999981880188,
+    "Contract: Month-to-month": 0.5133000016212463,
+    "InternetService: Fiber optic": 0.2667999863624573,
+    "OnlineSecurity: No": 0.22589999437332153,
+    "MonthlyCharges": 0.21170000731945038,
+    "TechSupport: No": 0.1808999925851822,
+    "PaymentMethod: Electronic check": 0.17739999294281006,
+    "Contract: Two year": 0.17399999499320984,
+    "PaperlessBilling: No": 0.14069999754428864,
+    "MultipleLines: No": 0.11379999667406082
+  }
+}
