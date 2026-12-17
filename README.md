@@ -2,7 +2,7 @@
 
 Predicts which telecom customers are about to cancel, explains why for each one, and ranks a whole customer list so a retention team knows who to call first.
 
-**Live demo:** _coming soon_ · **Stack:** Python, pandas, scikit-learn, XGBoost, TensorFlow/Keras, SHAP, Streamlit
+**Live demo:** [https://minahil-siddique-telco-churn-predictor-app-ai5riu.streamlit.app](https://minahil-siddique-telco-churn-predictor-app-ai5riu.streamlit.app) · **Stack:** Python, pandas, scikit-learn, XGBoost, TensorFlow/Keras, SHAP, Streamlit
 
 ![App: churn probability, reasons and suggested actions for one customer](docs/app_prediction.jpg)
 
